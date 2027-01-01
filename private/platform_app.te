@@ -12,3 +12,6 @@ net_domain(platform_app)
 bluetooth_domain(platform_app)
 
 platform_app_domain(platform_app)
+
+# SystemUI lists the USB functions, which depend on ro.usb.uvc.enabled.
+get_prop(platform_app, usb_uvc_enabled_prop)
